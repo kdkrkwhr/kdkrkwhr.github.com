@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="338" viewBox="0 0 640 338" role="img" aria-labelledby="title desc">
+  <title id="title">숫자는 같지만 범위가 다른 세 검사값</title>
+  <desc id="desc">10은 충족, 10 미만은 미충족, 10 이하는 기준과 겹쳐 판단 보류입니다.</desc>
+  <rect x="1" y="1" width="638" height="336" rx="22" fill="#142034" stroke="#374c68"/>
+  <path d="M348 88H478V288H348Z" fill="#183747"/>
+  <path d="M348 88V288" stroke="#8abeeb" stroke-dasharray="4 5" stroke-width="2"/>
+  <path d="M174 119H477 M174 189H477 M174 259H477" fill="none" stroke="#45607d" stroke-width="2"/>
+  <g font-family="system-ui,sans-serif" fill="#e8f1fc">
+    <text x="31" y="46" font-size="25" font-weight="750">기준: 검사값 ≥ 10</text>
+    <text x="348" y="78" text-anchor="middle" font-size="22" font-weight="750">10</text>
+    <text x="411" y="78" font-size="16" fill="#a9cfe4">충족 범위</text>
+    <g font-size="26" font-weight="700"><text x="35" y="128">10</text><text x="35" y="198">&lt;10</text><text x="35" y="268">≤10</text></g>
+    <g font-size="22" font-weight="700" text-anchor="middle"><text x="554" y="127" fill="#95ecc9">충족</text><text x="554" y="197" fill="#ffb0a2">미충족</text><text x="554" y="267" fill="#ffdc91">판단 보류</text></g>
+    <text x="174" y="311" font-size="16" fill="#b1c4da">← 더 작은 값</text>
+  </g>
+  <circle cx="348" cy="119" r="8" fill="#95ecc9"/>
+  <path d="M183 181l-9 8 9 8m-9-8h174" fill="none" stroke="#ffb0a2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="348" cy="189" r="8" fill="#183747" stroke="#ffb0a2" stroke-width="4"/>
+  <path d="M183 251l-9 8 9 8m-9-8h174" fill="none" stroke="#ffdc91" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="348" cy="259" r="8" fill="#ffdc91"/>
+</svg>

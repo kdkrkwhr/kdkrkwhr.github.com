@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="344" viewBox="0 0 640 344" role="img" aria-labelledby="title desc">
+  <title id="title">검사값 판정의 역할 분담</title>
+  <desc id="desc">질문에서 조건을 추출하고, 백엔드가 검증하여 고정된 SQL로 판정한 뒤 근거와 함께 반환합니다.</desc>
+  <rect x="1" y="1" width="638" height="342" rx="22" fill="#142034" stroke="#374c68"/>
+  <g fill="#1d304a" stroke="#436386">
+    <rect x="24" y="22" width="592" height="49" rx="9"/>
+    <rect x="24" y="85" width="592" height="49" rx="9"/>
+    <rect x="24" y="148" width="592" height="49" rx="9"/>
+    <rect x="24" y="211" width="592" height="49" rx="9"/>
+    <rect x="24" y="274" width="592" height="49" rx="9" fill="#173747" stroke="#64a9c8"/>
+  </g>
+  <path d="M320 72v10m-4-4 4 4 4-4 M320 135v10m-4-4 4 4 4-4 M320 198v10m-4-4 4 4 4-4 M320 261v10m-4-4 4 4 4-4" fill="none" stroke="#afd5ff" stroke-width="2"/>
+  <g font-family="system-ui,sans-serif" font-size="22" fill="#ecf5ff" font-weight="700">
+    <text x="43" y="54">연구자 질문</text><text x="43" y="117">조건 추출</text><text x="43" y="180">백엔드 검증</text><text x="43" y="243">고정 SQL</text><text x="43" y="306">판정 + 근거</text>
+  </g>
+  <g font-family="system-ui,sans-serif" font-size="19" fill="#c0d5e9">
+    <text x="250" y="54">같은 단위에서 10 이상인 기록</text>
+    <text x="250" y="117">GTE · 10  (LLM 선택)</text>
+    <text x="250" y="180">검사 개념 · 단위 · 연산자</text>
+    <text x="250" y="243">OMOP 측정값과 기준 비교</text>
+    <text x="250" y="306">충족 / 미충족 / 판단 보류</text>
+  </g>
+</svg>
