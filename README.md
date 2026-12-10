@@ -2,6 +2,22 @@
 
 > Personal technical blog built with **Jekyll** and published via **GitHub Pages**.
 
+[![Homepage with the latest engineering note and the article archive](./docs/images/readme-preview.png)](https://kdkrkwhr.github.io/)
+
+## How a post reaches the archive
+
+```mermaid
+flowchart LR
+    Post["Markdown post + front matter"] --> Build["Jekyll and Kramdown"]
+    Author["Author metadata"] --> Build
+    Layout["Post and site layouts"] --> Build
+    Build --> Article["Static article page"]
+    Build --> Index["Homepage archive"]
+    Index --> Filter["Search and category filters"]
+```
+
+A new file in [_posts](./_posts) supplies the article and its archive entry. The [homepage template](./index.html) builds the list, while [archive.js](./assets/js/archive.js) filters the published entries in the browser.
+
 ## 🌐 Live site
 
 🔗 https://kdkrkwhr.github.io
