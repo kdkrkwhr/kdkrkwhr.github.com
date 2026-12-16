@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 366" role="img" aria-labelledby="title desc">
+ <title id="title">SpecForge 검토·반영 흐름</title>
+ <desc id="desc">Jira 티켓과 연결 자료를 TypeScript 규칙 엔진이 확인한다. 사람은 Jira 패널 또는 Rovo에서 결과를 검토하고, 승인된 옵션만 Jira에 적용된다.</desc>
+ <defs>
+  <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M1 1l6 3-6 3z" fill="#90a8ff"/></marker>
+ </defs>
+ <rect x="1" y="1" width="718" height="364" rx="24" fill="#0f1729" stroke="#354361"/>
+ <g font-family="Pretendard, 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+  <text x="34" y="39" fill="#a8bbff" font-size="15" font-weight="700" letter-spacing="1.8">SPECFORGE · JIRA &amp; ROVO</text>
+  <text x="34" y="74" fill="#f3f6ff" font-size="27" font-weight="700">티켓을 읽고, 검토하고, 승인 후 반영</text>
+  <g stroke-width="1.5">
+   <rect x="34" y="102" width="292" height="83" rx="14" fill="#152743" stroke="#4e70b1"/>
+   <rect x="393" y="102" width="292" height="83" rx="14" fill="#202545" stroke="#7374cd"/>
+   <rect x="393" y="236" width="292" height="83" rx="14" fill="#312b22" stroke="#b89455"/>
+   <rect x="34" y="236" width="292" height="83" rx="14" fill="#13302f" stroke="#4f9a89"/>
+  </g>
+  <g fill="#f3f6ff" font-size="21" font-weight="700">
+   <text x="54" y="137">01  Jira에서 읽기</text>
+   <text x="413" y="137">02  규칙으로 검토</text>
+   <text x="413" y="271">03  사람이 승인</text>
+   <text x="54" y="271">04  Jira에 반영</text>
+  </g>
+  <g fill="#c4cfe5" font-size="16">
+   <text x="54" y="163">티켓 · 댓글 · 연결 자료</text>
+   <text x="413" y="163">14개 규칙 · 점수와 근거</text>
+   <text x="413" y="297">Jira 패널 / Rovo</text>
+   <text x="54" y="297">Acceptance Criteria · 하위 작업 · 이력</text>
+  </g>
+  <g stroke="#90a8ff" stroke-width="2.5" fill="none" marker-end="url(#arrow)">
+   <path d="M335 144h47"/><path d="M539 194v30"/><path d="M384 278h-47"/>
+  </g>
+  <text x="34" y="346" fill="#b2c2e3" font-size="15">준비도 점수 계산에는 LLM을 호출하지 않습니다.</text>
+ </g>
+</svg>
