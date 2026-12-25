@@ -16,7 +16,7 @@ comments: true
 ----
 
 ### 들어가며
-[어제 글](/2026/07/13/hermes-cron-workflow/)에서 cron의 `schedule`·`workdir`·`skills`·`deliver`를 정리했다. 그 글 마지막에 Discord 멀티봇에서의 deliver·wind-down을 미뤄 둔 것이 이 글이다.
+[어제 글](/ai/2026/07/13/hermes-cron-workflow.html)에서 cron의 `schedule`·`workdir`·`skills`·`deliver`를 정리했다. 그 글 마지막에 Discord 멀티봇에서의 deliver·wind-down을 미뤄 둔 것이 이 글이다.
 
 한 Discord 서버에 Hermes 프로필이 둘 이상(예: 코딩용 `default`, 분석·Kanban용 `nous-work`) 붙어 있으면, cron 결과가 **어느 봇 입에서, 어느 채널·스레드로** 나가는지가 운영의 전부다. deliver를 대충 `origin`으로만 두면 엉뚱한 스레드에 브리핑이 쌓이고, wind-down 없이 봇끼리 멘션이 붙으면 야간에 수십 턴 핑퐁이 난다. 이 글은 지금 돌리는 설정 기준으로 그 경계를 정리한다.
 

@@ -113,5 +113,5 @@ Orca는 **“클라우드 멀티프로토콜”** 이 아니라 **데스크톱 A
 ### 참고
 
 * [Orca — onorca.dev](https://www.onorca.dev/)
-* [Hermes Agent 소개 글](/2026/07/01/hermes-agent-intro.html)
-* [ACP 이해하기](/2026/07/15/acp-protocol.html)
+* [Hermes Agent 소개 글](/ai/2026/07/01/hermes-agent-intro.html)
+* [ACP 이해하기](/ai/2026/07/15/acp-protocol.html)

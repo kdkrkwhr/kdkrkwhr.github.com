@@ -17,7 +17,7 @@ comments: true
 
 ### 들어가며
 
-예전에 [Jenkins 설치](/2020/12/14/jenkins-install/), [Nginx 무중단 배포](/2020/12/10/nginx-nonstop/)로 “서버에 올리는” 쪽을 정리했다면, 요즘 사이드 프로젝트는 **서버를 안 쓰는** 경우가 많다. HTML 한 장 + 브라우저 API(또는 공개 JSON)면 충분할 때, VPS·Nginx·SSL을 또 깔 이유가 없다.
+예전에 [Jenkins 설치](/devops/2020/12/14/jenkins-install.html), [Nginx 무중단 배포](/devops/2020/12/10/nginx-nonstop.html)로 “서버에 올리는” 쪽을 정리했다면, 요즘 사이드 프로젝트는 **서버를 안 쓰는** 경우가 많다. HTML 한 장 + 브라우저 API(또는 공개 JSON)면 충분할 때, VPS·Nginx·SSL을 또 깔 이유가 없다.
 
 최근에 만든 정적 앱 두 개 — 종목 픽 모니터, 브라우저에서 엑셀 취합·검증 — 를 모두 GitHub Pages에 올렸다. 한쪽은 **10분마다 Actions가 데이터를 갱신**하고, 다른 쪽은 **푸시만 하면 즉시 배포**된다. 이 글은 그 최소 구성을 정리한다. (예전 CI/CD 글의 “가벼운 후속편”으로 보면 된다.)
 
