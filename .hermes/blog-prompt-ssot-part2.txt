@@ -9,8 +9,8 @@
 ## 소스
 
 - `.hermes/ssot-source-brief.md` — 2편 각도 전체
-- `D:\develop\git\agent-skill\shared\mediplexus-e2e\workflows\validate-ssot.md` — 검수 절차 (일반화)
-- `D:\develop\git\agent-skill\shared\mediplexus-e2e\workflows\convert-to-ssot.md` — 초안 변환 (일반화)
+- 워크플로 스킬 `validate-ssot.md` — 검수 절차 (일반화)
+- 워크플로 스킬 `convert-to-ssot.md` — 초안 변환 (일반화)
 - 1편 `_posts/2026-07-05-ssot-why-and-structure.md` 톤 맞추기
 
 ## 절차

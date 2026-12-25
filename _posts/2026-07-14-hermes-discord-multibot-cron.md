@@ -70,7 +70,7 @@ hermes -p default cron list
 | seoul-events-rss | `origin` (+ origin에 discord 스레드) | 생성 당시 스레드에 고정 |
 | blog-auto-post | `origin` | 블로그 job 생성 채널로 완료 보고 |
 | company-weather-pwa / daily-news-pwa / attendance-pwa-auto-maintain | `local` | push가 곧 배포, Discord 스팸 불필요 |
-| allre-tts extract-conditions… | `origin` | 실험 루프 — 지금은 **paused** |
+| tts 도구 extract-conditions… | `origin` | 실험 루프 — 지금은 **paused** |
 
 패턴을 한 줄로 말하면 이렇다.
 
@@ -109,7 +109,7 @@ hermes cron pause a64349322789          # blog-auto-post 잠깐 끔
 hermes cron resume a64349322789
 ```
 
-`allre-tts extract-conditions`처럼 **목표 달성(점수·streak) 후 self-pause**하는 prompt도 가능하다. 루프형 agent cron은 "언제 스스로 꺼질지"를 prompt에 명시하지 않으면 영원히 20분마다 떠든다.
+`tts 도구 extract-conditions`처럼 **목표 달성(점수·streak) 후 self-pause**하는 prompt도 가능하다. 루프형 agent cron은 "언제 스스로 꺼질지"를 prompt에 명시하지 않으면 영원히 20분마다 떠든다.
 
 #### 2) 조건부 `[SILENT]`
 

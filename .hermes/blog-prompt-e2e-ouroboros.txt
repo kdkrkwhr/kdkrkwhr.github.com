@@ -9,7 +9,7 @@
 ## 절차
 
 1. `.hermes/e2e-source-brief.md` 읽기 (핵심 소스)
-2. 필요 시 `D:\develop\project_management\docs\ai-e2e-workflow-presentation\index.html`에서 추가 맥락만 참고 (전체 HTML 파싱 불필요)
+2. 필요 시 개인 E2E 워크플로 슬라이드에서 추가 맥락만 참고 (전체 HTML 파싱 불필요)
 3. `.hermes/blog-style-guide.md` 와 `_posts/2026-07-01-hermes-agent-intro.md` 스타일 맞추기
 4. `.hermes/blog-topics.json`의 settings.forbidden(회사·내부 정보) 절대 포함 금지 — 개인 학습·오픈소스 도구 경험으로 일반화
 5. `_posts/2026-07-02-ai-e2e-ouroboros.md` 작성 (date는 2026-07-02)

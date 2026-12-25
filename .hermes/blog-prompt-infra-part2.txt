@@ -8,7 +8,7 @@
 
 ## 소스
 
-- `D:\develop\project_management\인프라_학습_용어와_구조.md` — ② 가상화, OS·Unix/Linux, 네트워크, ③ 2주차 로드맵
+- 개인 인프라 학습 노트 `인프라_학습_용어와_구조.md` — ② 가상화, OS·Unix/Linux, 네트워크, ③ 2주차 로드맵
 - 출처 [인프라 생존기](https://infra-survival.tistory.com/) 링크 유지 OK
 
 ## 절차

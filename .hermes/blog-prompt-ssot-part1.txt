@@ -10,13 +10,13 @@
 
 - `.hermes/ssot-source-brief.md` — 1편 각도 전체
 - `_posts/2026-07-01-ai-e2e-ouroboros.md` — E2E ⑦ SSoT 언급 (중복 최소화, 심화만)
-- 필요 시 `D:\develop\ssot\README.md` 구조·타입 표만 참고 (회사명·조직 repo URL 금지)
+- 필요 시 개인 SSoT 작업 폴더의 `README.md` 구조·타입 표만 참고 (회사명·조직 repo URL 금지)
 
 ## 절차
 
 1. 위 소스 읽기
 2. `.hermes/blog-style-guide.md` 와 ouroboros 글 톤 맞추기
-3. settings.forbidden 준수 — mediplexus·allRe·병원·사내 프로젝트·내부 GitHub org 언급 없이 **개인/소규모 팀 Git SSoT**로 일반화
+3. settings.forbidden 준수 — 회사·내부 시스템·고객사·조직 repo 언급 없이 **개인/소규모 팀 Git SSoT**로 일반화
 4. `_posts/2026-07-05-ssot-why-and-structure.md` 작성 (date는 2026-07-05)
 5. `blog-topics.json`에서 ssot-why-and-structure 토픽 status published, published_at 2026-07-05
 6. git add, commit, push origin master

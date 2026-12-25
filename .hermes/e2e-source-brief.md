@@ -1,6 +1,6 @@
 # AI E2E 워크플로우 — 블로그용 소스 브리프
 
-> 원본: `D:\develop\project_management\docs\ai-e2e-workflow-presentation\index.html`
+> 원본: 개인 E2E 워크플로 슬라이드
 > 블로그 글 작성 시 **회사명·내부 시스템명·고객사·실명 동료·내부 URL** 절대 금지. 개인 학습·일반 오픈소스 도구 경험으로 일반화.
 
 ## 핵심 메시지

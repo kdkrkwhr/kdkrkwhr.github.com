@@ -8,14 +8,14 @@
 
 ## 소스
 
-- `D:\develop\project_management\인프라_학습_용어와_구조.md` — ② DB·백업·운영, ③ 3~4주차 로드맵, ④ 착각 패턴, ⑤ 핵심 에피소드
+- 개인 인프라 학습 노트 `인프라_학습_용어와_구조.md` — ② DB·백업·운영, ③ 3~4주차 로드맵, ④ 착각 패턴, ⑤ 핵심 에피소드
 - 출처 [인프라 생존기](https://infra-survival.tistory.com/) 링크 유지 OK
 
 ## 절차
 
 1. 위 소스 해당 섹션 읽기
 2. `.hermes/blog-style-guide.md` 와 1~2편 톤 맞추기
-3. settings.forbidden 준수 — allRe·병원·사내 fact DB 등 **내부 프로젝트 매핑 표는 제외**하고, 4주차 로드맵은 "개인 프로젝트에 적용" 수준으로 일반화
+3. settings.forbidden 준수 — **내부 프로젝트 매핑 표는 제외**하고, 4주차 로드맵은 "개인 프로젝트에 적용" 수준으로 일반화
 4. `_posts/2026-07-04-infra-survival-db-backup-ops.md` 작성 (date는 2026-07-04)
 5. `blog-topics.json`에서 infra-survival-db-backup-ops 토픽 published, published_at 2026-07-04
 6. git add, commit, push origin master

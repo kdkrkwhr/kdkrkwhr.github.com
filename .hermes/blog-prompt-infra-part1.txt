@@ -8,14 +8,14 @@
 
 ## 소스
 
-- `D:\develop\project_management\인프라_학습_용어와_구조.md` — ① 온프레미스 전체 구조, ② 스토리지·NAS·SAN, ③ 1주차 로드맵
+- 개인 인프라 학습 노트 `인프라_학습_용어와_구조.md` — ① 온프레미스 전체 구조, ② 스토리지·NAS·SAN, ③ 1주차 로드맵
 - 출처 블로그 [인프라 생존기](https://infra-survival.tistory.com/) 링크는 유지 OK
 
 ## 절차
 
 1. 위 소스 파일 해당 섹션 읽기
 2. `.hermes/blog-style-guide.md` 와 `_posts/2022-01-20-push-server.md` 등 기존 글 스타일 맞추기
-3. `.hermes/blog-topics.json`의 settings.forbidden(회사·내부 시스템·고객사·실명·내부 URL) 절대 포함 금지 — allRe·병원·사내 프로젝트 언급 없이 **개인 학습·일반 온프레미스**로 일반화
+3. `.hermes/blog-topics.json`의 settings.forbidden(회사·내부 시스템·고객사·실명·내부 URL) 절대 포함 금지 — 회사·내부 프로젝트 언급 없이 **개인 학습·일반 온프레미스**로 일반화
 4. `_posts/2026-07-02-infra-survival-layer-storage.md` 작성 (date는 2026-07-02)
 5. `blog-topics.json`에서 infra-survival-layer-storage 토픽 status를 published, published_at 2026-07-02
 6. git add, commit, push origin master

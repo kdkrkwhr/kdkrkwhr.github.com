@@ -1,6 +1,6 @@
 # Git SSoT — 블로그용 소스 브리프 (2부작)
 
-> 원본 참고: `D:\develop\ssot\README.md`, `D:\develop\project_management\docs\ai-e2e-workflow-presentation\index.html` (SSoT 슬라이드), `D:\develop\git\agent-skill\shared\mediplexus-e2e\workflows\validate-ssot.md`, `convert-to-ssot.md`
+> 원본 참고: 개인 SSoT 작업 폴더의 `README.md`, E2E 워크플로 슬라이드, 워크플로 스킬의 `validate-ssot.md`·`convert-to-ssot.md`
 > 블로그 글 작성 시 **회사명·내부 시스템명·고객사·실명·내부 URL·조직 repo 이름** 절대 금지. 개인/소규모 팀의 Git SSoT 운영 경험으로 일반화.
 
 ## 1편 각도 — 왜·무엇·구조
